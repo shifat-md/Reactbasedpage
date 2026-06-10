@@ -1,6 +1,7 @@
 import React from 'react'
 import Logo from "../assets/vite.svg"
 const NavBar = () => {
+    
     return (
         <>
             <nav className='bg-gray-600 text-white py-5 '>
